@@ -4,16 +4,16 @@
 
 ## Table of Contents
 
-1. [1: Signal Reading of IR Remote](#1-signal-reading)
-2. [2: LED Toggle with IR Remote](#2-ir-led-toggle)
-3. [3: Servo Control with IR Remote](#3-ir-servo-control)
-4. [4: DC Motor Control with Potentiometer](#4-potentiometer-dc-motor-control)
+1. [Signal Reading of IR Remote](#1-signal-reading)
+2. [LED Toggle with IR Remote](#2-ir-led-toggle)
+3. [Servo Control with IR Remote](#3-ir-servo-control)
+4. [DC Motor Control with Potentiometer](#4-potentiometer-dc-motor-control)
 
 ---
 
 <a id="1-signal-reading"></a>
 
-## 1: Signal Reading of IR Remote 
+## 1. Signal Reading of IR Remote 
 
 ### Purpose
 Get proper signal readings from IR remote in Thonny Shell.
@@ -51,7 +51,7 @@ Fluorescent lights give “Invalid Start Pulse” errors. This error does not co
 
 <a id="2-ir-led-toggle"></a>
 
-## 2: LED Toggle with IR Remote 
+## 2. LED Toggle with IR Remote 
 
 ### Introduction/Purpose
 - Toggle LED on/off using “POWER” button on IR remote. Done to practice programming buttons on the remote to carry out assigned tasks.
@@ -118,7 +118,7 @@ The LED turned on and off as expected.
 
 <a id="3-ir-servo-control"></a>
 
-## 3: Servo Control with IR Remote 
+## 3. Servo Control with IR Remote 
 
 ### Purpose
 Control servo movement incrementally, going up when “+” button pressed and down when “-” button pressed on IR remote. Done to practice actuator control. 
@@ -212,7 +212,7 @@ Angle of servo motor increased/decreased in accordance with button pressed.
 
 <a id="4-potentiometer-dc-motor-control"></a>
 
-## 4: DC Motor Control with Potentiometer
+## 4. DC Motor Control with Potentiometer
 
 ### Purpose
 Control DC motor speed with potentiometer. Done to practice actuator control.  
