@@ -13,3 +13,6 @@ Check out the [**mechatronics projects**](https://powerraynger.github.io/Raysa-N
 
 # Crunch 3D
 Check out Raysa Nolasco and Jorge Marin's [**6-week Onshape Course**](https://powerraynger.github.io/Raysa-Nolasco-Portfolio/Crunch-3D) for Code Crunch Global!
+
+# Miscellaneous Mechatronics Projects
+Take a glance at the [**miscellaneous mechatronics projects**](https://powerraynger.github.io/Raysa-Nolasco-Portfolio/Miscellaneous-Mechatronics) Raysa Nolasco has worked on. 
